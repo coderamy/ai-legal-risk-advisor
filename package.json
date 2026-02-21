@@ -1,0 +1,24 @@
+{
+  "name": "ai-legal-risk-advisor",
+  "version": "1.0.0",
+  "description": "AI-Powered Contract Analysis & Risk Assessment",
+  "private": true,
+  "scripts": {
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "dev": "echo 'Use docker-compose up to run the application'",
+    "install:all": "cd backend && pip install -r requirements.txt && cd ../frontend && npm install"
+  },
+  "keywords": [
+    "legal",
+    "ai",
+    "contract-analysis",
+    "risk-assessment",
+    "django",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT"
+}
